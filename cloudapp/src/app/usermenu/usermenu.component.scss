@@ -23,6 +23,14 @@
   flex-direction: column;
 }
 
+.patron-workspace {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 140px;
+  min-height: 140px;
+}
+
 .slsp-primary-tabs {
   flex: 1 0 140px;
   // Keep the 40px tab bar and roughly 100px of form content visible.
@@ -49,6 +57,17 @@
   flex: 0 1 auto;
   min-height: 0;
   overflow-y: auto;
+
+  cloudapp-alert {
+    // Anchor below the 40px tabs, independently of the account header height.
+    position: absolute;
+    top: 48px;
+    bottom: auto;
+    left: 0;
+    right: var(--slsp-space-3);
+    width: auto;
+    max-height: calc(100% - 48px);
+  }
 }
 
 .patron-sync-status {

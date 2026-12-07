@@ -57,10 +57,11 @@
     scrollbar-gutter: stable;
   }
 
-  cloudapp-alert {
+  body cloudapp-alert {
     display: block;
-    position: static !important;
-    width: 100%;
+    overflow-y: auto;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.14));
+    z-index: 99;
     font-weight: var(--slsp-font-weight-regular);
 
     .alert {

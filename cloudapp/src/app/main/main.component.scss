@@ -115,3 +115,14 @@
     }
   }
 }
+
+cloudapp-alert {
+  // The account selection has no tabs to anchor the floating messages to.
+  position: fixed;
+  top: 1rem;
+  bottom: auto;
+  left: var(--slsp-space-3);
+  right: var(--slsp-space-3);
+  width: auto;
+  max-height: calc(100dvh - 2rem);
+}
