@@ -39,6 +39,7 @@ const ERROR_KEYS: Record<CardErrorType, string> = {
   INVALID_USER_GROUP: 'Errors.InvalidUserGroup',
   USER_GROUP_NOT_ELIGIBLE: 'Errors.UserGroupNotEligible',
   EDU_ID_SYNC_NOT_SUPPORTED: 'Errors.EduIdSyncNotSupported',
+  EDU_ID_LINK_UNAVAILABLE: 'Errors.EduIdLinkUnavailable',
   SYNC_OUTCOME_UNKNOWN: 'Errors.SyncOutcomeUnknown',
   SYNC_REFRESH_FAILED: 'Errors.SyncRefreshFailed',
   SYNC_PATRON_UNAVAILABLE: 'Errors.SyncPatronUnavailable',
@@ -69,6 +70,7 @@ const ERROR_KINDS: Record<CardErrorType, 'access' | 'warning' | 'error'> = {
   INVALID_USER_GROUP: 'warning',
   USER_GROUP_NOT_ELIGIBLE: 'warning',
   EDU_ID_SYNC_NOT_SUPPORTED: 'warning',
+  EDU_ID_LINK_UNAVAILABLE: 'warning',
   SYNC_OUTCOME_UNKNOWN: 'error',
   SYNC_REFRESH_FAILED: 'error',
   SYNC_PATRON_UNAVAILABLE: 'warning',
@@ -96,6 +98,7 @@ const ERROR_KINDS: Record<CardErrorType, 'access' | 'warning' | 'error'> = {
   UNEXPECTED_FAILURE: 'error',
 };
 const SUPPORT_ID_TYPES: ReadonlySet<CardErrorType> = new Set([
+  'EDU_ID_LINK_UNAVAILABLE',
   'SYNC_OUTCOME_UNKNOWN',
   'SYNC_REFRESH_FAILED',
   'SYNC_PATRON_UNAVAILABLE',
@@ -280,6 +283,7 @@ function errorStatus(type: CardErrorType): number {
       return 503;
     case 'EDU_ID_SYNC_NOT_SUPPORTED':
       return 400;
+    case 'EDU_ID_LINK_UNAVAILABLE':
     case 'USER_GROUP_NOT_ELIGIBLE':
       return 409;
     case 'INVALID_USER_GROUP':

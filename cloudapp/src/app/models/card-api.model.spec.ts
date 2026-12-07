@@ -61,6 +61,7 @@ describe('Card API models', () => {
     INVALID_USER_GROUP: true,
     USER_GROUP_NOT_ELIGIBLE: true,
     EDU_ID_SYNC_NOT_SUPPORTED: true,
+    EDU_ID_LINK_UNAVAILABLE: true,
     SYNC_OUTCOME_UNKNOWN: true,
     SYNC_REFRESH_FAILED: true,
     SYNC_PATRON_UNAVAILABLE: true,
@@ -102,7 +103,7 @@ describe('Card API models', () => {
       messages: [],
     };
 
-    expect(Reflect.ownKeys(errorTypes)).toHaveSize(28);
+    expect(Reflect.ownKeys(errorTypes)).toHaveSize(29);
     expect(error).toEqual({
       type: 'STALE_ELEMENT_REFERENCE',
       errorId: 'error-id',

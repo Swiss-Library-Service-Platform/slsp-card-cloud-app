@@ -68,6 +68,22 @@ describe('CardErrorService', () => {
     service = TestBed.inject(CardErrorService);
   });
 
+  it('keeps edu-ID prerequisite guidance and support ID in sync and group contexts', () => {
+    TestBed.inject(TranslateService).setTranslation('en', {
+      Errors: { EduIdLinkUnavailable: 'Contact SLSP Support to check the edu-ID link.' },
+    }, true);
+    const error = new HttpErrorResponse({ status: 409, error: {
+      type: 'EDU_ID_LINK_UNAVAILABLE', errorId: 'support-123', messages: [],
+    } });
+    for (const context of ['general', 'group-load'] as const) {
+      const presentation = service.presentation(error, undefined, context);
+      expect(presentation.kind).toBe('warning');
+      expect(presentation.message).toContain('Contact SLSP Support');
+      expect(presentation.message).toContain('Support ID: support-123');
+      expect(presentation.message).not.toContain('GroupsLoadFailed');
+    }
+  });
+
   it('presents a rejected card number as a warning distinct from service failures', () => {
     TestBed.inject(TranslateService).setTranslation(
       'en',

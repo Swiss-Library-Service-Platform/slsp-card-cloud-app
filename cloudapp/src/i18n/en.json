@@ -63,6 +63,7 @@
     "InvalidUserGroup": "Select a valid user group.",
     "UserGroupNotEligible": "This user group is no longer available for this account. Choose another group.",
     "EduIdSyncNotSupported": "edu-ID synchronization is not available for this patron.",
+    "EduIdLinkUnavailable": "This account’s edu-ID link is missing or invalid. Contact SLSP Support to check the account.",
     "SyncOutcomeUnknown": "We couldn’t confirm whether the update finished. It may still be running. Refresh the account and check the latest data before considering another update.",
     "SyncRefreshFailed": "The update finished, but the latest account data could not be loaded. Refresh the account; do not repeat the update.",
     "SyncPatronUnavailable": "The patron is no longer available after synchronization. Select the current account in Alma.",

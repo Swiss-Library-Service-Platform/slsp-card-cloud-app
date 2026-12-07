@@ -63,6 +63,7 @@
     "InvalidUserGroup": "Wählen Sie eine gültige Benutzergruppe.",
     "UserGroupNotEligible": "Diese Benutzergruppe ist für dieses Konto nicht mehr verfügbar. Wählen Sie eine andere Gruppe.",
     "EduIdSyncNotSupported": "Die edu-ID-Synchronisierung ist für dieses Konto nicht verfügbar.",
+    "EduIdLinkUnavailable": "Die edu-ID-Verknüpfung dieses Kontos fehlt oder ist ungültig. Wenden Sie sich zur Prüfung des Kontos an den SLSP Support.",
     "SyncOutcomeUnknown": "Der Abschluss der Aktualisierung konnte nicht bestätigt werden. Sie läuft möglicherweise noch. Laden Sie die Kontodaten neu und prüfen Sie den aktuellen Stand, bevor Sie eine weitere Aktualisierung starten.",
     "SyncRefreshFailed": "Die Aktualisierung ist abgeschlossen, aber die aktuellen Kontodaten konnten nicht geladen werden. Laden Sie die Daten neu, ohne die Aktualisierung zu wiederholen.",
     "SyncPatronUnavailable": "Das Konto ist nach der Synchronisierung nicht mehr verfügbar. Wählen Sie das aktuelle Konto in Alma.",
